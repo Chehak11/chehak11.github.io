@@ -224,3 +224,15 @@ table.spec td:first-child{color:var(--muted);width:32%}
 @keyframes i-flame{to{opacity:1;transform:scaleY(1)}}
 @keyframes i-lift{to{transform:translateY(-60px)}}
 @media (max-width:640px){.intro .icard{grid-template-columns:1fr;gap:18px}.intro .art{width:130px}}
+
+/* ---------- sub-project cards (gimbal, gripper, test frame) ---------- */
+.subcard{display:flex;gap:22px;align-items:center;border:1.5px solid var(--line);background:var(--paper);padding:16px;text-decoration:none;color:inherit;max-width:760px;margin:14px 0;transition:transform .15s,box-shadow .15s}
+.subcard:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--red)}
+.subcard img{width:150px;height:150px;flex:none;object-fit:contain;border:1px solid var(--line);background:#fff}
+.subcard img.photo{object-fit:cover}
+.subcard .t{display:flex;flex-direction:column;gap:6px;min-width:0}
+.subcard .k{font:500 12px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.subcard b{font-size:21px;line-height:1.25}
+.subcard .d{font-size:15px;color:var(--muted);max-width:60ch}
+.subcard .go{font:500 13px var(--mono);color:var(--red)}
+@media (max-width:600px){.subcard{gap:14px;padding:12px}.subcard img{width:96px;height:96px}.subcard b{font-size:18px}.subcard .d{font-size:14px}}
